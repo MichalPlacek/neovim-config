@@ -5,7 +5,7 @@ require("basic-config")
 require("plugins-lazy")
 
 vim.cmd([[colorscheme gruvbox]])
-vim.o.background = 'dark'
+vim.o.background = 'light'
 
 -- for avante plugin
 -- views can only be fully collapsed with the global statusline
